@@ -1,6 +1,6 @@
 # Getting started
 
-Launch **LeagueStats.java** or the **jar-file** of our _release candidates_. Make sure to:
+Launch **LeagueStats.java** or the **jar-file** of our _release candidates_. The **jar-file** is located in the **.zip** archive usually named _leagueStats-vX.X.jar_, where _X.X_ is the version history. Make sure to:
 - Get your own [Riot API-Key](https://developer.riotgames.com/)
 - Select the region of the summoner you want to look up
 - Enter an appropriate summoner name for the given region
@@ -14,7 +14,7 @@ Take note, that this application will need up to several minutes to launch its i
 
 This application will fetch quite a few amount of images from Riot's Data Servers at the first launch, causing the application to need even longer to launch on the first startup. After the first startup it will get those images from its own cache.
 
-Also take note that this application will create a **config.ini** and a **cache** directory. Deleting the cache results in a re-fetching of the images.
+Also take note that this application will create a **config.ini** and a **cache** directory next to the **jar-file**. Deleting the cache results in a re-fetching of the images.
 
 
 # Miscellaneous
