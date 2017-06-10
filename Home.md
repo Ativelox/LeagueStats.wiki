@@ -9,7 +9,15 @@ An application run for the summoner **Teeseuss** could look as follows:
 
 ![User Interface](http://i.imgur.com/WAU63v8.jpg)
 
+# Important 
+Take note, that this application will need up to several minutes to launch its interface, since we don't have a production key, and have to rely on the development key which is restricted to 10 GET-requests per 10 seconds. So this application utilizes sleeps to not exceed the rate-limits.
+
+This application will fetch quite a few amount of images from Riot's Data Servers at the first launch, causing the application to need even longer to launch on the first startup. After the first startup it will get those images from its own cache.
+
+Also take note that this application will create a **config.ini** and a **cache** directory. Deleting the cache results in a re-fetching of the images.
+
+
 # Miscellaneous
 If you want to change the Region or the Summonername, you can simply change the values in the **config.ini** next to your **jar-file**. Alternatively you can also just delete the **config.ini** this resets the configurations and you'll have to re-enter the three values.
 
-Also take note, that this application will need up to several minutes to launch its interface, since we don't have a production key, and have to rely on the development which is restricted to 10 GET-requests per 10 seconds. So this application utilizes sleeps to not exceed the rate-limits.
+If you want to see logs you can start this application from the **cmd** if you're on windows or the **shell** on linux.
